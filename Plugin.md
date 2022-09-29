@@ -13,12 +13,7 @@ Change pit game: `/pigstop setnewgame <pitgame>`
 
 # PitBlocks
 
-Pit blocks are blocks in which you drive over with a boat to activate a pit during a heat. In the config you are able to change the pit block, but I would recommend using the ingame command rather than edit the config.
-
-### PitBlock Command
-It is not recommended to set a pit block to a block found on track.
-
-`/pigstop setpitblock <block>`
+Pit blocks are blocks in which you drive over with a boat to activate a pit during a heat. In the config you are able to change the pit block, but I would recommend using the ingame command rather than edit the config. It is not recommended to change the pit block to a block on track.
 
 # PitGames
 
