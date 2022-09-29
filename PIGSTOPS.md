@@ -1,3 +1,7 @@
+# Compatibility with TimingSystem
+
+The TimingSystem pit region will interfere with pigstops and it is recommended to move the pitregion out of reach of the drivers.
+
 # Commands
 Command Base: `/pigstop` or `/pit` (You can use either of these to run a command)
 
