@@ -17,4 +17,6 @@ Pit blocks are blocks in which you drive over with a boat to activate a pit duri
 
 # PitGames
 
-Pit games are different versions of pigstops, currently not customisable. Each pit game requires you to click on items to finish.
+Pit games are different versions of pigstops, currently not customisable. Each pit game requires you to click on items to finish and can be chosen with the pitgame command. 
+
+On server restart, the pit game is defaulted to STANDARD and must be changed with the command again. Planned to be fixed soon.
