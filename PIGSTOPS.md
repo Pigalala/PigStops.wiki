@@ -1,7 +1,3 @@
-# PigStops
-
-PigStops is a plugin designed to spice up ice boat racing through pitstops.
-
 # Commands
 Command Base: `/pigstop` or `/pit` (You can use either of these to run a command)
 
