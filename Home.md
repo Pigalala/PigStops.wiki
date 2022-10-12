@@ -11,11 +11,11 @@ Change pit block: `/pigstop setpitblock <block>`
 
 Change pit game: `/pigstop setnewgame <pitgame>`
 
-Settings info: `/Pigstops info`
+Settings info: `/pigstops info`
 
 # PitBlocks
 
-Pit blocks are blocks in which you drive over with a boat to activate a pit during a heat. In the config you are able to change the pit block, but I would recommend using the ingame command rather than edit the config. It is not recommended to change the pit block to a block on track.
+Pit blocks are blocks in which you drive over with a boat to activate a pit during a heat. You can use the ingame command rather to change the block. It is not recommended to change the pit block to a block found on or near the track.
 
 On first using the plugin, the pit block is redstone block.
 
